@@ -1,6 +1,8 @@
 Welcome to the final-project-Soha18 wiki!
 # Overview
-**Smart Industrial Human-Machine Interface (HMI) System**: The system reads data from industrial sensors (via I2C/SPI), shows it on a touchscreen, and controls actuators (fans) through advanced decision logic (state-based control and thresholds + timers). Communication between hardware and the HMI app is handled via a custom character device driver.
+**Smart Industrial Human-Machine Interface (HMI) System**: 
+
+The system reads real-time temperature and humidity data from I2C sensors and displays it via a touchscreen interface developed using Qt. The system also controls a fan through a relay based on threshold logic and manual override. A custom character device driver handles communication between hardware peripherals and the application logic.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/db948cbc-c506-4f2f-8b61-b781eaccc971" alt="Alt text" width="450"/>
@@ -10,4 +12,20 @@ Welcome to the final-project-Soha18 wiki!
 Yocto project
 # Hardware Platform
 raspberry pi 4b
+
 https://github.com/cu-ecen-5013/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi
+
+I will use the Raspberry Pi 4B as primary hardware platform. It has robust community support and is compatible with Yocto through [meta-raspberrypi layer](https://github.com/agherzan/meta-raspberrypi).
+
+    📌 Sensors: BME280 (I2C)
+
+    📌 Actuator: Relay module connected to GPIO (controlling a fan)
+
+    📌 Input: Physical buttons for manual control
+
+    📌 Output: 5” SPI or HDMI touchscreen display
+
+### 🔧 Support Plan:
+I will include the meta-raspberrypi layer in Yocto build and configure SPI and I2C support via the config.txt and device tree overlays. 
+
+Qt will be included via the meta-qt5 layer.
