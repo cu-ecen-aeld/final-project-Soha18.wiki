@@ -17,15 +17,42 @@ https://github.com/cu-ecen-5013/yocto-assignments-base/wiki/Build-basic-YOCTO-im
 
 I will use the Raspberry Pi 4B as primary hardware platform. It has robust community support and is compatible with Yocto through [meta-raspberrypi layer](https://github.com/agherzan/meta-raspberrypi).
 
-    📌 Sensors: BME280 (I2C)
+📌 Sensors: BME280 (I2C)
 
-    📌 Actuator: Relay module connected to GPIO (controlling a fan)
+📌 Actuator: Relay module connected to GPIO (controlling a fan)
 
-    📌 Input: Physical buttons for manual control
+📌 Input: Physical buttons for manual control
 
-    📌 Output: 5” SPI or HDMI touchscreen display
+📌 Output: 5” SPI or HDMI touchscreen display
 
 ### 🔧 Support Plan:
 I will include the meta-raspberrypi layer in Yocto build and configure SPI and I2C support via the config.txt and device tree overlays. 
 
 Qt will be included via the meta-qt5 layer.
+
+# Open Source Projects Used
+https://www.yoctoproject.org/
+
+https://github.com/agherzan/meta-raspberrypi
+
+# Previously Discussed Content
+Yocto project and build systems
+
+# New Content
+Integration of Qt GUI application with Yocto
+
+Integration of GUI with backend logic through device files and Real-time sensor monitoring 
+
+# Shared Material
+[Raspberry Pi Hardware Support](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+
+[Raspberry Pi Hardware Hints](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints) page with DeviceTree information as well as SPI and I2C hardware support instructions.
+
+#  Source Code Organization
+Yocto Repository will be hosted at:  
+https://github.com/cu-ecen-aeld/final-project-Soha18
+
+# Team project members:
+Soha18
+
+# Schedule Page
