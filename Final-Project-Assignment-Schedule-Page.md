@@ -13,7 +13,7 @@
 
 | Target Milestone |Task Description | Status | Owner | Issue Link |
 |------------------|-----------------|--------|-------|------------|
-| Sprint 1         |Setup Yocto build system for Raspberry Pi | ➕     | Soha  | [Issue #1](https://github.com/yourusername/yourrepo/issues/1) |
+| Sprint 1         |Setup Yocto build system for Raspberry Pi | ➕     | Soha  | #1 - Setup Yocto (https://github.com/yourusername/yourrepo/issues/1)](https://github.com/yourusername/yourrepo/issues/1) |
 | Sprint 1         |Integrate custom layer and test minimal image | ❌     | Soha  | [Issue #2](https://github.com/yourusername/yourrepo/issues/2) |
 | Sprint 2         |Implement I2C-based sensor read logic in kernel module | 🔒     | Soha  | [Issue #3](https://github.com/yourusername/yourrepo/issues/3) |
 | Sprint 2         |Create character device driver for user-kernel communication | ❌     | Soha  | [Issue #4](https://github.com/yourusername/yourrepo/issues/4) |
