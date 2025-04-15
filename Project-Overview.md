@@ -38,6 +38,8 @@ https://github.com/agherzan/meta-raspberrypi
 # Previously Discussed Content
 Yocto project and build systems
 
+Character Device Driver
+
 # New Content
 Integration of Qt GUI application with Yocto
 
