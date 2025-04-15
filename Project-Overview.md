@@ -58,3 +58,5 @@ https://github.com/cu-ecen-aeld/final-project-Soha18
 Soha18
 
 # Schedule Page
+
+https://github.com/cu-ecen-aeld/final-project-Soha18/wiki/Final-Project-Assignment-Schedule-Page
