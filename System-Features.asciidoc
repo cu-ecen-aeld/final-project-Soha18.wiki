@@ -1,4 +1,4 @@
-## 🖥️ HMI Interface:
+### 🖥️ HMI Interface:
 
 GUI displaying:
 
@@ -14,13 +14,13 @@ User input:
 
 *         Mode selection (Auto/Manual).
 
-## 🌡️ Sensor Monitoring:
+### 🌡️ Sensor Monitoring:
 
 *     I2C Temperature & Humidity Sensor (BME280).
 
 *     Continuous data reading every X seconds.
 
-## ⚙️ Control Logic (Custom & Smart):
+### ⚙️ Control Logic (Custom & Smart):
 
 Automatic control based on sensor data:
 
@@ -36,13 +36,13 @@ Run-time Logging:
 
 Log total active fan time and temperature profile.
 
-## 🎛️ Actuator Control:
+### 🎛️ Actuator Control:
 
 *     Fan/Heater via GPIO.
 
 *     Control via character driver + exposed /dev/hmi_ctrl.
 
-## 💾 Logging:
+### 💾 Logging:
 
 *     Store sensor values and actuator states to a log file.
 
