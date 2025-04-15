@@ -46,9 +46,7 @@ Integration of Qt GUI application with Yocto
 Integration of GUI with backend logic through device files and Real-time sensor monitoring 
 
 # Shared Material
-[Raspberry Pi Hardware Support](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
-
-[Raspberry Pi Hardware Hints](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints) page with DeviceTree information as well as SPI and I2C hardware support instructions.
+N/A
 
 #  Source Code Organization
 Yocto Repository will be hosted at:  
