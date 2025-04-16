@@ -21,6 +21,6 @@
 | Sprint 3         |Add button controls and actuator logic via GPIO/relay | ❌     | Soha  | #6 - Manual Control + Actuator (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/6) |
 | Sprint 3         |Final integration and logic validation (state-based + timers) | ❌     | Soha  | #7 - Final Logic Integration (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/7) |
 | Sprint 4         |System testing and bug fixing | ❌     | Soha  | #8 - Testing and Debugging (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/8) |
-| Sprint 4         |Prepare documentation and demo video | ❌     | Soha  | #9 - Documentation + Demo (https://github.com/yourusername/yourrepo/issues/9) (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/9) |
+| Sprint 4         |Prepare documentation and demo video | ❌     | Soha  | #9 - Documentation + Demo (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/9)) |
 
 
