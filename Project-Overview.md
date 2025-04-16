@@ -11,11 +11,11 @@ The system reads real-time temperature and humidity data from I2C sensors and di
 # Target Build System
 Yocto project
 # Hardware Platform
-raspberry pi 4b
+Raspberry Pi 3 B+
 
 https://github.com/cu-ecen-5013/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi
 
-I will use the Raspberry Pi 4B as primary hardware platform. It has robust community support and is compatible with Yocto through [meta-raspberrypi layer](https://github.com/agherzan/meta-raspberrypi).
+I will use the Raspberry Pi 3 B+ as primary hardware platform. It has robust community support and is compatible with Yocto through [meta-raspberrypi layer](https://github.com/agherzan/meta-raspberrypi).
 
 📌 Sensors: BME280 (I2C)
 
@@ -46,7 +46,9 @@ Integration of Qt GUI application with Yocto
 Integration of GUI with backend logic through device files and Real-time sensor monitoring 
 
 # Shared Material
-N/A
+Build basic YOCTO image for RaspberryPi
+
+https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi
 
 #  Source Code Organization
 Yocto Repository will be hosted at:  
