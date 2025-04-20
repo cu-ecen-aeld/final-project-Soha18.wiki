@@ -56,11 +56,14 @@ Build basic YOCTO image for RaspberryPi
 https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi
 
 #  Source Code Organization
-Yocto Repository will be hosted at:  
-https://github.com/cu-ecen-aeld/final-project-Soha18
+the project application will be hosted at:  
+https://github.com/cu-ecen-aeld/final-project-Soha18.git
 
 # Team project members:
-Soha18
+Soha18  is handling all parts of the project.
+
+# Blockers
+No blockers yet.
 
 # Schedule Page
 
