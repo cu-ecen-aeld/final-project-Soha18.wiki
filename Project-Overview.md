@@ -5,7 +5,7 @@ Welcome to the final-project-Soha18 wiki!
 The system reads real-time temperature and humidity data from I2C sensors and displays it via a touchscreen interface developed using Qt. The system also controls a fan through a relay based on threshold logic and manual override. A custom character device driver handles communication between hardware peripherals and the application logic.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/db948cbc-c506-4f2f-8b61-b781eaccc971" alt="Alt text" width="450"/>
+<img src="https://github.com/cu-ecen-aeld/final-project-Soha18/blob/main/project_diagram.jpg" alt="Project Diagram" width="450" />
 </p>
 
 # Target Build System
@@ -23,7 +23,7 @@ I will use the Raspberry Pi 3 B+ as primary hardware platform. It has robust com
 
 📌 Input: Physical buttons for manual control
 
-📌 Output: 5” SPI or HDMI touchscreen display
+📌 Output: 3.5” SPI or HDMI touchscreen display
 
 ### 🔧 Support Plan:
 I will include the meta-raspberrypi layer https://github.com/agherzan/meta-raspberrypi in Yocto build and configure SPI and I2C support via the config.txt and device tree overlays. 
@@ -41,9 +41,11 @@ https://github.com/meta-qt5/meta-qt5.git
 # Previously Discussed Content
 Yocto project and build systems
 
-Character Device Driver
+Character Device Driver: assignment-8 https://github.com/cu-ecen-aeld/assignment-8-Soha18.git
 
 # New Content
+Not discussed in the course: 
+
 Integration of Qt GUI application with Yocto
 
 Integration of GUI with backend logic through device files and Real-time sensor monitoring 
