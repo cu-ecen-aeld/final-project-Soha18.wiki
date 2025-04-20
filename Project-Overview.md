@@ -26,14 +26,17 @@ I will use the Raspberry Pi 3 B+ as primary hardware platform. It has robust com
 📌 Output: 5” SPI or HDMI touchscreen display
 
 ### 🔧 Support Plan:
-I will include the meta-raspberrypi layer in Yocto build and configure SPI and I2C support via the config.txt and device tree overlays. 
+I will include the meta-raspberrypi layer https://github.com/agherzan/meta-raspberrypi in Yocto build and configure SPI and I2C support via the config.txt and device tree overlays. 
 
 Qt will be included via the meta-qt5 layer.
+https://github.com/meta-qt5/meta-qt5.git
 
 # Open Source Projects Used
 https://www.yoctoproject.org/
 
 https://github.com/agherzan/meta-raspberrypi
+
+https://github.com/meta-qt5/meta-qt5.git
 
 # Previously Discussed Content
 Yocto project and build systems
