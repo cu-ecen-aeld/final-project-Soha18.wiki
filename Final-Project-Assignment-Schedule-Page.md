@@ -18,7 +18,7 @@
 | Sprint 2         |Implement I2C-based sensor read logic in kernel module |   ✔️    | Soha  | #3 - I2C Sensor Driver (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/3) |
 | Sprint 2         |Create character device driver for user-kernel communication | ❌     | Soha  | #4 - Char Device Driver (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/4) |
 | Sprint 3         |Develop Qt GUI to visualize temperature/humidity | ➕     | Soha  | #5 - Qt GUI Interface (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/5) |
-| Sprint 3         |Add button controls and actuator logic via GPIO/relay | ❌     | Soha  | #6 - Manual Control + Actuator (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/6) |
+| Sprint 3         |Add button controls and actuator logic via GPIO/relay |   ➕    | Soha  | #6 - Manual Control + Actuator (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/6) |
 | Sprint 3         |Final integration and logic validation (state-based + timers) | ❌     | Soha  | #7 - Final Logic Integration (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/7) |
 | Sprint 4         |System testing and bug fixing | ❌     | Soha  | #8 - Testing and Debugging (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/8) |
 | Sprint 4         |Prepare documentation and demo video | ❌     | Soha  | #9 - Documentation + Demo (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/9)) |
