@@ -16,7 +16,7 @@
 | Sprint 1         |Setup Yocto build system for Raspberry Pi | ✔️     | Soha  | #1 - Setup Yocto (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/1) |
 | Sprint 1         |Integrate custom layer and test minimal image |   ✔️    | Soha  | #2 - Custom Yocto Layer (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/2) |
 | Sprint 2         |Implement simple GUI to display sensor values and integrate simple control panel |   ✔️    | Soha  | #3 - Simple Qt GUI app (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/3) |
-| Sprint 3         |Activate Touchscreen display as input on SPI bus | ✔️     | Soha  | #5 - Qt GUI Interface (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/5) |
+| Sprint 2         |Activate Touchscreen display as input on SPI bus | ✔️     | Soha  | #5 - Qt GUI Interface (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/5) |
 | Sprint 3         |Add button controls and actuator logic via GPIO/relay |   ➕    | Soha  | #6 - Manual Control + Actuator (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/6) |
 | Sprint 3         |Final integration and logic validation (state-based + timers) | ❌     | Soha  | #7 - Final Logic Integration (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/7) |
 | Sprint 4         |System testing and bug fixing | ❌     | Soha  | #8 - Testing and Debugging (https://github.com/cu-ecen-aeld/final-project-Soha18/issues/8) |
