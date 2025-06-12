@@ -19,7 +19,7 @@ I will use the Raspberry Pi 3 B+ as primary hardware platform. It has robust com
 
 📌 Sensors: BME280 (I2C)
 
-📌 Actuator: Relay module connected to GPIO (controlling a fan)
+📌 Actuator: 1-Channel active-low Relay module connected to GPIO (controlling a fan)
 
 📌 Input: Physical buttons for manual control
 
@@ -48,7 +48,7 @@ Not discussed in the course:
 
 Integration of Qt GUI application with Yocto
 
-Integration of GUI with backend logic through device files (DTB overlay) and Real-time sensor monitoring 
+Integration of GUI with backend logic through device files (DTB overlay), Real-time sensor monitoring and GPIO interfacing using libgpiod shared library
 
 # Shared Material
 Build basic YOCTO image for RaspberryPi
